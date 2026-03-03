@@ -1,0 +1,76 @@
+<style>
+body{
+  font-family:Arial;
+  margin:0;
+  background:#eef2f6;
+  color:#333;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(90deg,#0a3d62,#1e5f8a);
+  color:white;
+  padding:25px;
+  text-align:center;
+}
+
+/* MENU */
+nav{
+  background:#2f6f9f;
+  padding:12px;
+  text-align:center;
+}
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+  padding:8px 14px;
+  border-radius:8px;
+  transition:0.3s;
+}
+nav a:hover{
+  background:rgba(255,255,255,0.2);
+}
+
+/* SEKCJE */
+.page{
+  padding:20px 40px;
+}
+
+/* KARTY PRODUKTÓW */
+.cards{
+  display:flex;
+  gap:20px;
+  padding:20px 0;
+  flex-wrap:wrap;
+}
+.card{
+  background:white;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  width:250px;
+  transition:0.25s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* CENA */
+.price{
+  font-weight:bold;
+  color:#0a3d62;
+  font-size:18px;
+}
+
+/* STOPKA */
+footer{
+  background:#0a3d62;
+  color:white;
+  text-align:center;
+  padding:15px;
+  margin-top:40px;
+}
+</style>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptopy - TechCity</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f6f8}
+header{background:#0a3d62;color:white;padding:20px;text-align:center}
+nav{background:#1e5f8a;padding:10px;text-align:center}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold}
+.cards{display:flex;gap:20px;padding:30px;flex-wrap:wrap}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 3px 8px rgba(0,0,0,0.1);width:250px}
+.price{font-weight:bold;color:#0a3d62}
+</style>
+</head>
+<body>
+
+<header>
+<h1>TechCity - Sklep Elektroniczny</h1>
+<p>Smartfony • Laptopy • Komputery • Akcesoria</p>
+</header>
+
+<nav>
+<a href="#" onclick="showPage('home')">Strona główna</a>
+<a href="#" onclick="showPage('smartfony')">Smartfony</a>
+<a href="#" onclick="showPage('laptopy')">Laptopy</a>
+<a href="#" onclick="showPage('kontakt')">Kontakt</a>
+</nav>
+
+<!-- STRONA GŁÓWNA -->
+<section id="home" class="page">
+<h2>Witamy w TechCity</h2>
+<p>Najlepsza elektronika w centrum miasta!</p>
+
+<h3>🔥 Promocje tygodnia</h3>
+<div class="cards">
+  <div class="card"><h3>Galaxy X</h3><p class="price">1999 zł</p></div>
+  <div class="card"><h3>Laptop Pro 15</h3><p class="price">3999 zł</p></div>
+  <div class="card"><h3>Słuchawki AirSound</h3><p class="price">299 zł</p></div>
+</div>
+
+<h3>📦 Kategorie</h3>
+<div class="cards">
+  <div class="card"><h3>Smartfony</h3><p>Najnowsze modele</p></div>
+  <div class="card"><h3>Laptopy</h3><p>Do pracy i gier</p></div>
+  <div class="card"><h3>Akcesoria</h3><p>Słuchawki, myszy i więcej</p></div>
+</div>
+
+<h3>⭐ Najczęściej kupowane</h3>
+<div class="cards">
+  <div class="card"><h3>iPhone Pro</h3><p class="price">4999 zł</p></div>
+  <div class="card"><h3>Gaming X</h3><p class="price">5999 zł</p></div>
+  <div class="card"><h3>Pixel 8</h3><p class="price">2999 zł</p></div>
+</div>
+
+</section>
+
+
+<!-- SMARTFONY -->
+<section id="smartfony" class="page" style="display:none">
+<h2>Smartfony</h2>
+<div class="cards">
+  <div class="card"><h3>Galaxy X</h3><p class="price">1999 zł</p></div>
+  <div class="card"><h3>iPhone 13 Pro</h3><p class="price">4999 zł</p></div>
+  <div class="card"><h3>Galaxy S20</h3><p class="price">2499 zł</p></div>
+  <div class="card"><h3>iPhone 12 Mini</h3><p class="price">3999 zł</p></div>
+  <div class="card"><h3>Pixel 8</h3><p class="price">2999 zł</p></div>
+  <div class="card"><h3>OnePlus 12</h3><p class="price">3299 zł</p></div>
+  <div class="card"><h3>Xiaomi 14</h3><p class="price">1899 zł</p></div>
+  <div class="card"><h3>Samsung A54</h3><p class="price">1599 zł</p></div>
+  <div class="card"><h3>iPhone SE</h3><p class="price">2799 zł</p></div>
+  <div class="card"><h3>Motorola Edge</h3><p class="price">2199 zł</p></div>
+  <div class="card"><h3>Realme GT</h3><p class="price">1799 zł</p></div>
+  <div class="card"><h3>Nokia X100</h3><p class="price">1399 zł</p></div>
+  <div class="card"><h3>Samsung A32</h3><p class="price">1250 zł</p></div>
+</div>
+</section>
+
+<!-- LAPTOPTY -->
+<section id="laptopy" class="page" style="display:none">
+<h2>Laptopy</h2>
+<div class="cards">
+  <div class="card"><h3>Laptop Pro 15</h3><p class="price">3999 zł</p></div>
+  <div class="card"><h3>Gaming X</h3><p class="price">5999 zł</p></div>
+  <div class="card"><h3>UltraBook Air</h3><p class="price">3499 zł</p></div>
+  <div class="card"><h3>Business Pro 14</h3><p class="price">4599 zł</p></div>
+  <div class="card"><h3>Gaming Beast RTX</h3><p class="price">7499 zł</p></div>
+  <div class="card"><h3>StudentBook 13</h3><p class="price">2799 zł</p></div>
+  <div class="card"><h3>Creator Studio 16</h3><p class="price">6899 zł</p></div>
+  <div class="card"><h3>Office Light 15</h3><p class="price">2499 zł</p></div>
+  <div class="card"><h3>PowerBook Max</h3><p class="price">8299 zł</p></div>
+  <div class="card"><h3>TravelBook Slim</h3><p class="price">3199 zł</p></div>
+  <div class="card"><h3>Gaming Nitro</h3><p class="price">5699 zł</p></div>
+  <div class="card"><h3>WorkStation Pro</h3><p class="price">9999 zł</p></div>
+</div>
+</section>
+
+
+<!-- KONTAKT -->
+<section id="kontakt" class="page" style="display:none">
+<h2>Kontakt</h2>
+<p>Email: techelekt@gda.pl</p>
+<p>Telefon: +48 888 099 576</p>
+<p>Sklep znajduje się w centrum miasta.</p>
+</section>
+
+<footer>
+<p>© 2026 TechCity</p>
+</footer>
+
+<script>
+function showPage(pageId) {
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(page => page.style.display = 'none');
+  document.getElementById(pageId).style.display = 'block';
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,5 @@
+| klawiatury  | myszki      | monitory     | głośniki   | słuchawki   | GPU        | CPU         | kable       |
+| ----------- | ----------- | ------------ | ---------- | ----------- | ---------- | ----------- | ----------- |
+| Logitech G  | Logitech M  | Dell U2419H  | Bose QC35  | Sony WH1000 | Nvidia RTX | Intel i7    | USB-C       |
+| Razer Black | Razer Death | Samsung S24F | JBL Flip 5 | Beats Solo  | AMD Radeon | AMD Ryzen 5 | HDMI        |
+| Corsair K70 | SteelSeries | LG 27GL850   | Logitech Z | Sennheiser  | Nvidia GTX | Intel i5    | DisplayPort |
